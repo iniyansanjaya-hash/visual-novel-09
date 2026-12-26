@@ -34,7 +34,7 @@ const story = {
     bgImage: "",
     sprite: "",
     speaker: "Yansa",
-    text: "Tentu saja! M-Mana hadiahku? Konsep u-ulang tahun bagi para manusia, seharusnya k-k-kau juga membawa h-hadiah untukku malam ini selain kue dan... pisau disakumu.",
+    text: "Tentu saja! M-Mana hadiahku? Konsep u-ulang tahun bagi para manusia, seharusnya k-k-kamu juga membawa h-hadiah untukku malam ini selain kue dan... pisau disakumu.",
     next: "scene4"
   },
   curiga: {
@@ -42,7 +42,7 @@ const story = {
     bgImage: "",
     sprite: "",
     speaker: "Yansa",
-    text: "M-memangnya itu penting? Bukankah k-kita teman? aku tahu kamu m-menyukaiku— ah maksudku Y-Yansa, k-kau menyukainya, dan kurasa aku j-j-juga menyukai mu^^",
+    text: "M-memangnya itu penting? Bukankah k-kita teman? aku tahu kamu m-menyukaiku— ah maksudku Y-Yansa, k-kamu menyukainya, dan kurasa aku j-j-juga menyukai mu^^",
     next: "scene4"
   },
   scene4: {
